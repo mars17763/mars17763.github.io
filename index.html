@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars - Main Page</title>
+    <link rel="stylesheet" href="styles/main_page.css">
+</head>
+
+<script src="js/main_page.js" defer></script>
+
+<body class="gradient-bg">
+    <div class="bg"></div>
+    <div class="bg bg2"></div>
+    <div class="bg bg3"></div>
+    <div class="nav-logo">
+        <img height="60" width="60" src="mars-profile.jpg" alt="MARSGLOBUS">
+        <h3>MarsGlobus</h3>
+    </div>
+    <nav class="normal-nav">
+        <div class="nav-bar">
+            <ul class="sidebar">
+                <li><a href="#" onclick="close_sidebar()"><img height="20" width="20" src="icons/x-square.svg" alt="CLOSE-ICON"></a></li>
+                <li><a href="index.html"><img height="20" width="20" src="icons/home.svg" alt="HOME-ICON"> Home</a></li>
+                <li><a href="projects.html"><img height="20" width="20" src="icons/code.svg" alt="PROJECTS-ICON"> Projects</a></li>
+                <li><a href="work-in-progress.html"><img height="20" width="20" src="icons/file-text.svg" alt="JSON-ICON"> JSON UI Generator</a></li>
+            </ul>
+            <ul>
+                <li><a class="sidebar-only" href="#" onclick="open_sidebar()"><img height="20" width="20" src="icons/list.svg" alt="LIST-ICON"></a></li>
+                <li><a class="hideMobile" href="index.html"><img height="20" width="20" src="icons/home.svg" alt="HOME-ICON"> Home</a></li>
+                <li><a class="hideMobile" href="projects.html"><img height="20" width="20" src="icons/code.svg" alt="PROJECTS-ICON"> Projects</a></li>
+                <li><a class="hideMobile" href="work-in-progress.html"><img height="20" width="20" src="icons/file-text.svg" alt="JSON-ICON"> JSON UI Generator</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <h1 class="large-header">MarsGlobus</h1>
+        <p class="typewriter-text big-header"></p>
+        <div class="home-page-items card-highlight">
+            <div class="logo">
+                <img height="60" width="60" src="mars-profile.jpg" alt="MARSGLOBUS">
+            </div>
+            <div class="profile-text">
+                <p class="large-header left-aligned">Hello, I am Mars</p>
+                <p class="big-header left-aligned">I am a hobby addon and resource pack creator. I love making free packs aswell as other projects such as my JSON UI Generator</p>
+            </div>
+            <div class="card-wrapper">
+                <a href="projects.html" class="button-fill"><img height="20" width="20" src="icons/code.svg" alt="PROJECTS-ICON"> My Work</a>
+                <a href="https://discord.gg/PY4PkAVb8n" target="_blank" class="button-fill button-blue"><img height="32" width="32" src="icons/discord.png" alt="DISCORD-ICON"> Join my discord</a>
+                <a href="https://github.com/mars17763" target="_blank" class="button-fill button-grey"><img height="32" width="32" src="icons/github.png" alt="GITHUB-ICON"> My Github</a>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            <p>Links:</p>
+            <a href="icon-links.html" target="_self">Icon links</a>
+            <p><a href="https://discord.gg/PY4PkAVb8n" target="_blank">My Discord Server</a></p>
+            <p><a href="https://github.com/mars17763" target="_blank">My Github</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>
